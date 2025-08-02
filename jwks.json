@@ -1,0 +1,10 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "kid": "lxyG0p64e7dZh1parOP0excFfiu-geL3TGEzNs85eok",
+      "n": "s_3hJsgTdcAo2CFfWZ5KmTd4gtfgcx9DwgJUE0Y8NK_BFkjeGISbgxAwKydfwtDzhfSxzqRdJO5rhcA26jiEojR1VtPXKLcrvhpf3I8OsTV3ddbzflKFf15897stGxi0rMQTuP0EbpcbmTgcl4JgphDKZnpnzEqQHIQfdf_IiaJH2-th9Pfiz1thvC2BS9KXo3EM5dMd-yAlgw9qcj7IQ__UhqgeOQ4aG1Mhn4kXMOx7mxGFucZWPw8G4r7qELV-TGTWTbl4IdF9U97nJ3CtzcixmAiz6NBQrmbo_Q3A5H97Ab7icvea-hmhZUFH_9VEz9GS6M6H7TbakrMV9tYl6Q",
+      "e": "AQAB"
+    }
+  ]
+}
